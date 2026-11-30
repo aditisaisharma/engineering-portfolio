@@ -3,7 +3,7 @@
 > **Celestial Engineering Laboratory**: A production-grade personal engineering portfolio and interactive systems observatory for **Aditi Sai Sharma**, First-Year Undergraduate in Computer Science & Artificial Intelligence at **Newton School of Technology, ADYPU, Pune**.
 
 [![Build & Deploy](https://github.com/aditisaisharma/engineering-portfolio/actions/workflows/deploy.yml/badge.svg)](https://github.com/aditisaisharma/engineering-portfolio/actions/workflows/deploy.yml)
-[![Live Site](https://img.shields.io/badge/Live_Observatory-Active-5AA9FF?style=flat&logo=safari)](https://aditisaisharma.github.io/engineering-portfolio/)
+[![Live Site](https://img.shields.io/badge/Live_Observatory-Active-5AA9FF?style=flat&logo=safari)](https://aditi-sai-sharma-portfolio.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-aditisaisharma-181717?style=flat&logo=github)](https://github.com/aditisaisharma)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aditisaisharma-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/aditisaisharma/)
 
